@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ofan | IT Support & Technical Admin</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body data-theme="light" data-lang="id">
+
+    <div class="dot-bg"></div>
+
+    <div class="toolbar">
+        <button id="theme-toggle" class="tool-btn"><i class="fas fa-moon"></i></button>
+        <button id="lang-toggle" class="tool-btn">ID</button>
+    </div>
+
+    <main class="container">
+        <header class="header">
+            <h1 class="brand">OFan<span>.</span></h1>
+            <div class="burger" id="burger-menu">
+                <span></span><span></span><span></span>
+            </div>
+        </header>
+
+        <section class="hero">
+            <h2 class="greeting" data-i18n="greeting">Halo semuanya! 👋</h2>
+            <h3 class="role">
+                <span data-i18n="im-a">Saya seorang</span> 
+                <span id="typing-text" class="mono-text"></span><span class="cursor">|</span>
+            </h3>
+        </section>
+
+        <nav class="main-nav">
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#" id="link-home" onclick="toggleSection('home')" data-i18n="nav-home">Home</a></li>
+                <li><a href="#" id="link-education" onclick="toggleSection('education')" data-i18n="nav-edu">Pendidikan</a></li>
+                <li><a href="#" id="link-experience" onclick="toggleSection('experience')" data-i18n="nav-exp">Pengalaman</a></li>
+                <li><a href="#" id="link-projects" onclick="toggleSection('projects')" data-i18n="nav-proj">Proyek</a></li>
+                <li><a href="#" id="link-cert" onclick="toggleSection('cert')" data-i18n="nav-cert">Sertifikasi</a></li>
+                <li><a href="#" id="link-resume" onclick="toggleSection('resume')" data-i18n="nav-resume">Resume</a></li>
+            </ul>
+        </nav>
+
+        <div id="content-area">
+            <!-- Pendidikan -->
+            <div id="education" class="timeline-container">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="time-content">
+                        <span class="time-year">2016 - 2021</span>
+                        <h4 data-i18n="edu-unilak">Universitas Lancang Kuning</h4>
+                        <p data-i18n="edu-unilak-desc">S1 Sistem Informasi - IPK 3.35</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="time-content">
+                        <span class="time-year">2013 - 2016</span>
+                        <h4 data-i18n="edu-smk">SMK Negeri 6 Pekanbaru</h4>
+                        <p data-i18n="edu-smk-desc">Rekayasa Perangkat Lunak - Nilai 83.93</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pengalaman -->
+            <div id="experience" class="timeline-container">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="time-content">
+                        <span class="time-year">2024 - Present</span>
+                        <h4 data-i18n="exp-1-title">IT Officer</h4>
+                        <p>PT Arsyalita Duta Mandiri (UPPKB Tenayan Raya)</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="time-content">
+                        <span class="time-year">2023</span>
+                        <h4 data-i18n="exp-2-title">Freelance Technical Support</h4>
+                        <p>Bank Sinarmas Syaria, Pekanbaru</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="time-content">
+                        <span class="time-year">2022 - 2023</span>
+                        <h4 data-i18n="exp-3-title">Admin HR</h4>
+                        <p>PT Sumatera Kemasindo, Pekanbaru</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Proyek -->
+            <div id="projects" class="timeline-container">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="time-content">
+                        <span class="time-year">Project</span>
+                        <h4 data-i18n="proj-1-title">Refreshment Hardware Bank Sinarmas</h4>
+                        <p data-i18n="proj-1-desc">Migrasi data, pembaruan perangkat keras & instalasi sistem keamanan perbankan.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="time-content">
+                        <span class="time-year">Thesis</span>
+                        <h4 data-i18n="proj-2-title">Sistem Informasi Pengarsipan Akreditasi</h4>
+                        <p data-i18n="proj-2-desc">Rancang bangun sistem pengarsipan dokumen digital untuk Fakultas Ilmu Komputer.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sertifikasi -->
+            <div id="cert" class="timeline-container">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="time-content">
+                        <h4 data-i18n="cert-1">IT Support Google - Coursera</h4>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="time-content">
+                        <h4 data-i18n="cert-2">Foundation of Cybersecurity - Coursera</h4>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="time-content">
+                        <h4 data-i18n="cert-3">Laravel Web Development - Sanbercode</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Resume Section -->
+            <div id="resume" class="resume-section">
+                <div class="resume-card">
+                    <span class="badge-doc">DOKUMEN</span>
+                    <h2 data-i18n="nav-resume">Resume</h2>
+                    <p data-i18n="resume-desc">Unduh CV lengkap saya untuk melihat rincian pekerjaan dan keahlian teknis lainnya.</p>
+                    <a href="https://drive.google.com/drive/u/4/folders/1nAEi--LMcXPG4PazVRV0MZtbC2U-k8vG" target="_blank" class="btn-download" data-i18n="download-btn">Download Resume</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="cta-wrapper">
+            <button class="btn-touch" id="cta-button" data-i18n="cta-btn">Hubungi Saya</button>
+            <div class="social-reveal" id="social-options">
+                <a href="https://www.linkedin.com/in/ofan" target="_blank" class="soc-link" style="--d: 0.1s"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/ofan698" target="_blank" class="soc-link" style="--d: 0.2s"><i class="fab fa-github"></i></a>
+                <a href="mailto:ofan698@gmail.com" target="_blank" class="soc-link" style="--d: 0.3s"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2026 OFan. <span data-i18n="footer-made">Dibuat dengan</span> <span class="heart">❤️</span></p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
